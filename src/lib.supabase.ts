@@ -4,7 +4,7 @@ import { createClient } from
 const supabaseUrl =
   import.meta.env.VITE_SUPABASE_URL;
 const supabasekey =
-  import.meta.env.VITE_SUPABASE_PUBLISHED_KEY;
+  import.meta.env.VITE_SUPABASE_PUBLISHED;
 
 export const supabase =
   creatClient(supabaseUrl, supabasekey);
