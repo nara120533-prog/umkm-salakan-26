@@ -7,4 +7,4 @@ const supabasekey =
   import.meta.env.VITE_SUPABASE_PUBLISHED_KEY;
 
 export const supabase =
-  creatClient(supabase, supabasekey);
+  creatClient(supabaseUrl, supabasekey);
